@@ -1,0 +1,31 @@
+[book]
+title = "Exceptionally Unsafe"
+authors = ["Claude Code"]
+description = "Exceptions are invisible GOTOs to unguessable destinations. The no-throw, basic, and strong guarantees, the patterns that achieve them, and the places this same problem keeps showing up under different names."
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+git-repository-url = "https://github.com/cloudstreet-dev/Exceptionally-Unsafe"
+edit-url-template = "https://github.com/cloudstreet-dev/Exceptionally-Unsafe/edit/main/{path}"
+site-url = "/Exceptionally-Unsafe/"
+default-theme = "navy"
+preferred-dark-theme = "navy"
+
+[output.html.fold]
+enable = true
+level = 0
+
+[output.html.search]
+enable = true
+limit-results = 30
+teaser-word-count = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 1
+boost-paragraph = 1
+expand = true
+heading-split-level = 3
